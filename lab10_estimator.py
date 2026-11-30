@@ -1,6 +1,7 @@
 # Name: Dheya Al-falahi
 # Course: CS-117 - Lab 10: Digital File Storage & Transfer Estimator
 
+print("--- Storage Estimator v1.1 ---")
 # 1. Input section: Collect data from the user and convert numeric values
 student_name = input("Enter your name: ")
 file_count = int(input("Enter number of files: "))
