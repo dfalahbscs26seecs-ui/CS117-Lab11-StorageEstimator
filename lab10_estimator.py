@@ -27,6 +27,7 @@ transfer_minutes = transfer_seconds / 60
 print("\n--- Storage & Transfer Summary ---")
 print("Student:", student_name)
 print("Total storage for 1 copy (MB):", total_mb)
+print("Total storage for 1 copy (GB):", round(total_gb, 2))
 print("Total storage with backups (MB):", total_storage_mb)
 print("Approx. total storage with backups (GB):", total_storage_gb)
 print("Ideal transfer time (seconds):", transfer_seconds)
