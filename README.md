@@ -1,5 +1,4 @@
-﻿# Digital File Storage & Transfer Estimator
-
+# Storage Estimator Main Version
 ## Purpose
 A Python program developed for CS-117 (Lab 10 & Lab 11) to estimate total storage requirements (including backup copies) and ideal file transfer times based on upload speed.
 
